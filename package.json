@@ -1,0 +1,29 @@
+{
+  "name": "watchparty",
+  "version": "1.0.0",
+  "description": "Real-time watch party application with voice chat",
+  "main": "backend/src/app.js",
+  "scripts": {
+    "start": "node backend/src/app.js",
+    "dev": "nodemon backend/src/app.js",
+    "test": "jest",
+    "deploy": "docker-compose up --build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/username/watchparty.git"
+  },
+  "keywords": [
+    "webrtc",
+    "video",
+    "chat",
+    "realtime",
+    "watchparty"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/username/watchparty/issues"
+  },
+  "homepage": "https://github.com/username/watchparty#readme"
+}
